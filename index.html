@@ -33,7 +33,7 @@
         }
         .hero {
             text-align: center;
-            margin: 2rem;
+            padding: 2rem;
             animation: slideUp 1s ease-out;
         }
         @keyframes slideUp {
@@ -41,16 +41,21 @@
             to { transform: translateY(0); opacity: 1; }
         }
         .hero img {
-            max-width: 90%;
+            max-width: 100%;
+            height: auto;
             border-radius: 14px;
             box-shadow: 0 10px 25px rgba(0,0,0,0.5);
             transition: transform 0.3s ease;
+            margin-bottom: 2rem;
         }
         .hero img:hover {
             transform: scale(1.03);
         }
         .cta-buttons {
-            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
         }
         .cta-buttons a {
             text-decoration: none;
@@ -58,8 +63,6 @@
             background-color: #ff5e57;
             padding: 1rem 2rem;
             border-radius: 8px;
-            margin: 0.5rem;
-            display: inline-block;
             font-weight: bold;
             box-shadow: 0 5px 10px rgba(0,0,0,0.3);
             transition: background 0.3s ease;
@@ -86,13 +89,16 @@
         <h1>🌍 Travelkeye Itinerary Generator</h1>
         <p>Custom travel plans made by AI – in seconds. Adventurous. Unique. Free to try.</p>
     </header>
+
     <div class="hero">
-        <img src="https://cdn.pixabay.com/photo/2016/03/27/07/08/globe-trotter-1283655_1280.jpg" alt="Adventure travel">
+        <img src="https://i.imgur.com/X40Heuc.jpeg" alt="Adventure travel">
+
         <div class="cta-buttons">
             <a href="https://buy.stripe.com/test_fake_5usd" target="_blank">💾 Download PDF for $5</a>
             <a href="https://travelkeye-itinerary-demo.streamlit.app" class="test-link" target="_blank">🚀 Try It for Free</a>
         </div>
     </div>
+
     <footer>
         © 2025 Travelkeye. Built with love and AI.
     </footer>
